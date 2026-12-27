@@ -1,0 +1,163 @@
+{
+  "format": 1,
+  "updated": "2026-12-27",
+
+  "hours": {
+    "opens": "17:00",
+    "closes": "21:30",
+    "closedDays": ["lunedì", "martedì"],
+    "closures": []
+  },
+
+  "newIngredients": [],
+
+  "pizzaOfTheMonth": "2026-12",
+
+  "dishes": {
+    "MESE": [
+      { "name": "L'ultima", "price": 9.00, "ingredients": "crema_radicchio mozzarella scamorza_affumicata porchetta radicchio mandorle" }
+    ],
+
+    "CLASSICHE": [
+      { "name": "Pizza Nonno Beppe", "price": 8.00, "ingredients": "mozzarella pomodoro melanzane_fritte ricotta grana pomodorini" },
+      { "name": "Margherita", "price": 5.00, "ingredients": "pomodoro mozzarella" },
+      { "name": "Marinara", "price": 4.00, "ingredients": "pomodoro aglio origano" },
+      { "name": "Boscaiola", "price": 7.00, "ingredients": "pomodoro mozzarella funghi_misti" },
+      { "name": "Bufalina", "price": 6.00, "ingredients": "pomodoro bufala" },
+      { "name": "Capricciosa", "price": 7.50, "ingredients": "pomodoro mozzarella cotto champignon carciofi wurstel" },
+      { "name": "Diavola", "price": 6.00, "ingredients": "pomodoro mozzarella salamino_piccante" },
+      { "name": "Grigliata", "price": 7.50, "ingredients": "pomodoro mozzarella verdure_griglia" },
+      { "name": "Parmigiana", "price": 7.00, "ingredients": "pomodoro mozzarella melanzane_fritte grana" },
+      { "name": "Prosciutto e funghi", "price": 6.50, "ingredients": "pomodoro mozzarella cotto champignon" },
+      { "name": "4 Formaggi", "price": 6.50, "ingredients": "pomodoro mozzarella asiago emmenthal gorgonzola" },
+      { "name": "4 Stagioni", "price": 7.50, "ingredients": "pomodoro mozzarella champignon cotto carciofi olive" },
+      { "name": "Romana", "price": 6.00, "ingredients": "pomodoro mozzarella acciughe origano" },
+      { "name": "Inglesina", "price": 7.00, "ingredients": "pomodoro mozzarella crudo" },
+      { "name": "Spinacina", "price": 6.00, "ingredients": "pomodoro mozzarella spinaci ricotta" },
+      { "name": "Tonno e cipolla", "price": 6.50, "ingredients": "pomodoro mozzarella tonno cipolla" },
+      { "name": "3 Formaggi", "price": 6.50, "ingredients": "pomodoro mozzarella asiago emmenthal" },
+      { "name": "Vegetariana", "price": 8.00, "ingredients": "pomodoro mozzarella verdure_miste" },
+      { "name": "Viennese", "price": 6.00, "ingredients": "pomodoro mozzarella wurstel" },
+      { "name": "Prosciutto cotto", "price": 6.00, "ingredients": "pomodoro mozzarella cotto" },
+      { "name": "Funghi", "price": 6.00, "ingredients": "pomodoro mozzarella champignon" },
+      { "name": "Pugliese", "price": 6.00, "ingredients": "pomodoro mozzarella cipolla_tropea" },
+      { "name": "B.R.G.", "price": 8.00, "ingredients": "pomodoro mozzarella bresaola rucola grana" },
+      { "name": "Siciliana", "price": 7.00, "ingredients": "pomodoro mozzarella acciughe capperi olive" }
+    ],
+
+    "SPECIALI": [
+      { "name": "Aleandro", "price": 7.50, "ingredients": "pomodoro mozzarella cotto champignon salamino origano" },
+      { "name": "Anna", "price": 7.50, "ingredients": "pomodoro mozzarella radicchio salsiccia gorgonzola" },
+      { "name": "Barbara", "price": 7.50, "ingredients": "pomodoro mozzarella salamino radicchio pancetta_affumicata" },
+      { "name": "Bud", "price": 7.50, "ingredients": "pomodoro mozzarella fagioli cipolla porchetta" },
+      { "name": "Carbonara", "price": 7.00, "ingredients": "pomodoro mozzarella guanciale pecorino uovo" },
+      { "name": "Delizia", "price": 7.50, "ingredients": "pomodoro mozzarella zucchine stracchino crudo" },
+      { "name": "Diva", "price": 8.00, "ingredients": "pomodoro mozzarella carciofi brie crudo" },
+      { "name": "Don Camillo", "price": 7.00, "ingredients": "pomodoro mozzarella brie pancetta_affumicata noci" },
+      { "name": "Elena", "price": 8.50, "ingredients": "pomodoro mozzarella bufala rucola pomodori crudo" },
+      { "name": "Erica", "price": 7.00, "ingredients": "pomodoro mozzarella porcini gorgonzola" },
+      { "name": "F8", "price": 8.00, "ingredients": "pomodoro mozzarella sette_formaggi" },
+      { "name": "Gian", "price": 7.50, "ingredients": "pomodoro mozzarella cipolla peperoni salsiccia wurstel" },
+      { "name": "Galoppo", "price": 7.50, "ingredients": "pomodoro mozzarella cavallo champignon peperoni" },
+      { "name": "Inferno", "price": 7.50, "ingredients": "pomodoro mozzarella salamino cipolla olive gorgonzola" },
+      { "name": "Italy", "price": 6.50, "ingredients": "pomodoro mozzarella ricotta pomodorini rucola" },
+      { "name": "La Centuria", "price": 7.50, "ingredients": "pomodoro mozzarella stracchino acciughe pomodorini_gialli" },
+      { "name": "La Sette", "price": 8.00, "ingredients": "pomodoro mozzarella salamino champignon pomodori_secchi stracchino noci" },
+      { "name": "Maialata", "price": 8.00, "ingredients": "pomodoro mozzarella cipolla salsiccia porchetta" },
+      { "name": "Marta", "price": 8.00, "ingredients": "pomodoro mozzarella acciughe olive rucola burrata" },
+      { "name": "Amatriciana", "price": 7.00, "ingredients": "pomodoro mozzarella guanciale pecorino pepe" },
+      { "name": "Meraviglia", "price": 7.50, "ingredients": "pomodoro mozzarella melanzane_fritte peperoni_fritti salsiccia" },
+      { "name": "Montanara", "price": 7.50, "ingredients": "pomodoro mozzarella cipolla porcini salsiccia" },
+      { "name": "Oktoberfest", "price": 7.50, "ingredients": "pomodoro mozzarella patate_bollite cipolla pancetta wurstel" },
+      { "name": "Paesana", "price": 8.00, "ingredients": "pomodoro mozzarella carciofi rucola provola pancetta_arrotolata" },
+      { "name": "Parma", "price": 7.50, "ingredients": "pomodoro mozzarella brie crudo" },
+      { "name": "Partenope", "price": 8.00, "ingredients": "pomodoro bufala capperi acciughe olive_nere salamino origano" },
+      { "name": "Pinturicchio", "price": 6.50, "ingredients": "pomodoro mozzarella salamino pomodorini", "detail": "Pomodorini in cottura" },
+      { "name": "Pippo", "price": 7.50, "ingredients": "pomodoro mozzarella patate_bollite pancetta_affumicata gorgonzola" },
+      { "name": "Pluto", "price": 7.00, "ingredients": "pomodoro mozzarella chiodini salsiccia" },
+      { "name": "Pony", "price": 7.50, "ingredients": "pomodoro mozzarella cavallo rucola grana" },
+      { "name": "Porcanzana", "price": 8.00, "ingredients": "pomodoro mozzarella pancetta melanzane_fritte gorgonzola grana" },
+      { "name": "Regina", "price": 8.00, "ingredients": "pomodoro mozzarella crudo asparagi grana", "detail": "Tutto cotto" },
+      { "name": "Sofia", "price": 8.00, "ingredients": "pomodoro mozzarella melanzane patate_bollite porchetta" },
+      { "name": "Soleggiata", "price": 7.00, "ingredients": "pomodoro mozzarella salamino olive pomodori_secchi" },
+      { "name": "Speed", "price": 6.50, "ingredients": "pomodoro mozzarella emmenthal pancetta_affumicata" },
+      { "name": "Tacos", "price": 8.00, "ingredients": "pomodoro mozzarella tonno acciughe cipolla salamino origano" },
+      { "name": "Terence", "price": 8.00, "ingredients": "pomodoro mozzarella peperoni capperi tonno origano" },
+      { "name": "Trevigiana", "price": 7.50, "ingredients": "pomodoro mozzarella pancetta_affumicata radicchio grana" },
+      { "name": "Valtellina", "price": 8.00, "ingredients": "pomodoro mozzarella robiola rucola bresaola" },
+      { "name": "Veneta", "price": 8.00, "ingredients": "pomodoro mozzarella champignon asiago soppressa" },
+      { "name": "Zingara", "price": 7.00, "ingredients": "pomodoro mozzarella champignon peperoni olive_nere" }
+    ],
+
+    "BIANCHE": [
+      { "name": "Aosta", "price": 8.00, "ingredients": "mozzarella chiodini porcini speck" },
+      { "name": "Brixen", "price": 8.00, "ingredients": "mozzarella scamorza melanzane speck" },
+      { "name": "Perugia", "price": 7.00, "ingredients": "mozzarella patate_bollite salsiccia rosmarino" },
+      { "name": "Tre di Tre", "price": 8.00, "ingredients": "mozzarella asiago emmenthal fontina chiodini porcini champignon" },
+      { "name": "Alvise", "price": 9.00, "ingredients": "mozzarella pomodorini_gialli", "afterBake": "burrata culatello rucola" },
+      { "name": "Friosa", "price": 8.00, "ingredients": "mozzarella friarielli salsiccia pecorino" },
+      { "name": "Roma", "price": 6.00, "ingredients": "mozzarella pecorino pepe" },
+      { "name": "Damiano", "price": 9.00, "ingredients": "mozzarella pomodorini bresaola rucola burrata" }
+    ],
+
+    "MARE": [
+      { "name": "Artico", "price": 8.00, "ingredients": "pomodoro mozzarella salmone zucchine" },
+      { "name": "Baltico", "price": 10.00, "ingredients": "mozzarella gamberoni porcini guanciale" },
+      { "name": "Pacifico", "price": 8.00, "ingredients": "pomodoro mozzarella gamberetti rucola salsa_rosa" }
+    ],
+
+    "PATATOSE": [
+      { "name": "Patatosa", "price": 6.50, "ingredients": "pomodoro mozzarella patatine_fritte" },
+      { "name": "Pataciccia", "price": 7.00, "ingredients": "pomodoro mozzarella salsiccia patatine_fritte" },
+      { "name": "L'Americana", "price": 7.00, "ingredients": "pomodoro mozzarella bacon patatine_fritte" },
+      { "name": "La Tedesca", "price": 7.00, "ingredients": "pomodoro mozzarella wurstel patatine_fritte" },
+      { "name": "L'Italiana", "price": 7.00, "ingredients": "pomodoro mozzarella salamino_piccante patatine_fritte" }
+    ],
+
+    "CALZONI": [
+      { "name": "Arlecchino", "price": 7.00, "ingredients": "mozzarella cotto champignon", "afterBake": "pomodoro" },
+      { "name": "Brighella", "price": 7.50, "ingredients": "mozzarella verdure_griglia", "afterBake": "pomodoro" },
+      { "name": "Gianduia", "price": 8.00, "ingredients": "mozzarella pancetta stracchino porcini", "afterBake": "culatello" },
+      { "name": "Pantalone", "price": 7.50, "ingredients": "mozzarella champignon salamino gorgonzola", "afterBake": "rucola pomodoro" }
+    ],
+
+    "BAGUETTE": [
+      { "name": "Fiordaliso", "price": 7.50, "ingredients": "mozzarella brie chiodini", "afterBake": "rucola crudo" },
+      { "name": "Gelsomino", "price": 7.00, "ingredients": "mozzarella pancetta patate_bollite porcini", "afterBake": "pomodoro" },
+      { "name": "Orchidea", "price": 7.50, "ingredients": "mozzarella melanzane_fritte provola", "afterBake": "pancetta_arrotolata" },
+      { "name": "Rosa", "price": 8.00, "ingredients": "mozzarella gamberetti zucchine", "afterBake": "rucola salsa_rosa" },
+      { "name": "Tulipano", "price": 8.00, "ingredients": "mozzarella peperoni gorgonzola", "afterBake": "porchetta pomodoro" }
+    ],
+
+    "PIADINE": [
+      { "name": "Emilia", "price": 6.00, "ingredients": "stracchino rucola crudo" },
+      { "name": "Piemonte", "price": 6.00, "ingredients": "mozzarella champignon pancetta" },
+      { "name": "Veneto", "price": 6.00, "ingredients": "mozzarella asiago soppressa" },
+      { "name": "Calabria", "price": 6.00, "ingredients": "mozzarella provola_affumicata spianata melanzane" },
+      { "name": "Capriccioso", "price": 6.50, "ingredients": "mozzarella pomodoro cotto wurstel champignon", "detail": "Pane tostato", "shape": "TOAST" },
+      { "name": "Vegetariano", "price": 6.50, "ingredients": "mozzarella pomodoro verdure_miste", "detail": "Pane tostato", "shape": "TOAST" },
+      { "name": "Panozzo", "price": 7.00, "ingredients": "farcitura", "detail": "Pane pizza, farcitura a piacere: scrivila nelle note", "shape": "TOAST" }
+    ],
+
+    "PANINI": [
+      { "name": "Texas", "price": 10.00, "ingredients": "hamburger formaggio bacon pomodori lattuga patatine_fritte" },
+      { "name": "Alabama", "price": 10.00, "ingredients": "hamburger_vegetale formaggio melanzane zucchine patatine_fritte" },
+      { "name": "Montana", "price": 10.00, "ingredients": "provola porchetta cipolla peperoni patatine_fritte" },
+      { "name": "Colorado", "price": 10.00, "ingredients": "cotoletta formaggio lattuga patatine_fritte" }
+    ],
+
+    "FRITTI": [
+      { "name": "Patate fritte", "price": 3.50, "ingredients": "patatine_fritte" },
+      { "name": "Crocchette di patate", "price": 4.00, "ingredients": "patate", "detail": "10 pezzi" },
+      { "name": "Olive ascolana", "price": 4.00, "ingredients": "olive ripieno_ascolana", "detail": "8 pezzi" },
+      { "name": "Mozzarella", "price": 4.00, "ingredients": "mozzarella", "detail": "8 pezzi" },
+      { "name": "Anelli di cipolla", "price": 4.00, "ingredients": "cipolla" },
+      { "name": "Crocchette di pollo", "price": 5.00, "ingredients": "pollo", "detail": "8 pezzi" }
+    ],
+
+    "TRANCIO": [
+      { "name": "Margherita al trancio", "price": 3.00, "ingredients": "pomodoro mozzarella" },
+      { "name": "Farcita al trancio", "price": 3.50, "ingredients": "pomodoro mozzarella farcitura", "detail": "Chiedi le farciture del giorno" }
+    ]
+  }
+}
